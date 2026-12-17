@@ -15,12 +15,12 @@ You'll fill in the "What it does" column in Part 1.
 
 | File | What it does |
 |---|---|
-| `index.html` | |
-| `styles.css` | |
-| `app.js` | |
-| `data.js` | |
-| `README.md` | This file! Your mission instructions |
-| `AGENTS.md` | Instructions for Codex on how to work with you |
+| `index.html` | Defines the page’s structure, including the title, category dropdown, and space for the place cards. It also tells the browser which CSS and JavaScript files to load. |
+| `styles.css` | Controls how the page looks, including its colors, spacing, and card layout. |
+| `app.js` | Uses the list in `data.js` to build the cards and fill the dropdown. It also handles what happens when you pick a category. |
+| `data.js` | Stores the list of Chicago places, including each place’s name, neighborhood, category, description, and cost. |
+| `README.md` | Explains how to open the app and guides you through the workshop activities. |
+| `AGENTS.md` | Gives Codex instructions for helping you during the workshop. |
 
 ## ▶️ How to run the app
 
